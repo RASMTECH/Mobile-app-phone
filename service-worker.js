@@ -1,5 +1,4 @@
-const CACHE_NAME = "rasm360-pro-shell-v1";
-const APP_ENTRY = "./RASM360_PRO_Timetable_Generator.html";
+const CACHE_NAME = "rasm360-pro-shell-v1";const APP_ENTRY = "./index.html";
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
